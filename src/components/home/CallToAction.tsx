@@ -1,7 +1,6 @@
-import { Link } from 'react-router-dom'
-import { ArrowRight, Mail } from 'lucide-react'
-
 import Container from '../ui/Container'
+import ContactButton from '../contact/ContactButton'
+
 
 export default function CallToAction() {
   return (
@@ -19,23 +18,7 @@ export default function CallToAction() {
         </p>
 
         <div className="mt-8 flex flex-wrap justify-center gap-4">
-
-          <Link
-            to="/contact"
-            className="inline-flex items-center gap-2 rounded-lg bg-accent px-6 py-3 font-semibold text-white transition-colors hover:bg-accent-hover"
-          >
-            <Mail size={18} />
-            Get in Touch
-          </Link>
-
-          <Link
-            to="/cv"
-            className="inline-flex items-center gap-2 rounded-lg border border-slate-500 px-6 py-3 font-semibold text-white transition-colors hover:bg-slate-800"
-          >
-            View My CV
-            <ArrowRight size={18} />
-          </Link>
-
+          <ContactButton />
         </div>
 
       </Container>

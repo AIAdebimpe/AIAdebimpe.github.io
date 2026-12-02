@@ -42,9 +42,6 @@ export default function Footer() {
                 Software Projects
               </Link>
 
-              <Link to="/cv" className="hover:text-accent">
-                Curriculum Vitae
-              </Link>
             </div>
           </div>
 

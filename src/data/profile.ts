@@ -18,6 +18,11 @@ export const profile: ProfessionalProfile = {
     'of scalable software applications.',
 
   github: 'https://github.com/AIAdebimpe',
+
+  linkedin: 'https://www.linkedin.com/in/ademola-i-adebimpe-phd-researcher',
+
+  image: `${import.meta.env.BASE_URL}images/profile_pix.webp`,
+  imageAlt: 'Professional profile portrait',
 }
 
 export const highlights: Highlight[] = [
@@ -26,7 +31,7 @@ export const highlights: Highlight[] = [
     label: 'Imperial College London',
   },
   {
-    value: '5+ Years',
+    value: '10+ Years',
     label: 'Teaching Experience',
   },
   {
